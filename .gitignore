@@ -1,0 +1,8 @@
+.promo-tools/
+package/
+promo*
+*.dll
+*.zip
+*.bak
+Workshop/PinHover/
+Workshop/cover.png
