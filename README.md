@@ -1,6 +1,6 @@
 # Pin & Pick · 悬浮卡片增强
 
-[下载安装包 / Download](https://github.com/caoshuwen132/PinAndPick/releases/latest/download/PinHover.zip) · [宣传短片 / Demo](Workshop/Pin-and-Pick.mp4)
+[下载安装包 / Download](https://github.com/caoshuwen132/PinAndPick/releases/latest/download/PinHover.zip) · [宣传短片 / Demo · Bilibili](https://www.bilibili.com/video/BV1m1UCz3EE2/)
 
 <img src="Workshop/cover.jpg" width="360" alt="Pin & Pick">
 
@@ -18,9 +18,9 @@ In Oxygen Not Included, clicking a crowded tile cycles through its contents. Pin
 | 右键拖动、滚轮缩放 | 卡片跟随地图移动和缩放 | Drag with the right button or scroll to pan and zoom. |
 | 单击右键 | 收起卡片，再点一次关闭详情 | Right-click to dismiss the cards, then again to close details. |
 
-固定卡片每帧刷新。支持 Better Info Cards 的扩展卡片布局。宣传片使用截图演示操作。
+固定卡片每帧刷新。支持 Better Info Cards 的扩展卡片布局。
 
-Pinned cards refresh every frame. Better Info Cards is optional. The demo illustrates the controls using game screenshots.
+Pinned cards refresh every frame. Better Info Cards is optional.
 
 ## 安装 / Installation
 
